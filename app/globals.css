@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0f14;
+  --card: #121822;
+  --muted: #9aa4b2;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 100% -50%, rgba(88, 101, 242, 0.15), rgba(0,0,0,0) 60%),
+              radial-gradient(900px 600px at -20% 120%, rgba(0, 209, 178, 0.12), rgba(0,0,0,0) 60%),
+              var(--bg);
+  color: white;
+}
+
+.container {
+  @apply mx-auto max-w-3xl px-4;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  @apply rounded-2xl backdrop-blur-md;
+}
+
+.input {
+  @apply w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder-white/50 outline-none ring-0 focus:border-white/20;
+}
+
+.button {
+  background: linear-gradient(135deg, #5865f2, #00d1b2);
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-3 font-medium text-white shadow-lg shadow-black/30 transition hover:brightness-110 disabled:opacity-50;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/80;
+}
